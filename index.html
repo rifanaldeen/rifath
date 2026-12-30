@@ -1,0 +1,2396 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rifath Al Thameem — Planning Engineer – Maintenance (Emirates Terminals FM, Special Airport Systems & Airfield Infrastructures) at Dubai Airports." />
+  <meta property="og:title" content="Rifath Al Thameem — Maintenance Planning & Scheduling Engineer" />
+  <meta property="og:description" content="Planning Engineer – Maintenance at Farnek Services, Dubai Airports (T1, T2 & T3). 1000+ staff scheduled, IBM DA Maximo 7.6, Society of Engineers – UAE." />
+  <meta property="og:image" content="assets/og.jpg" />
+  <meta property="og:type" content="website" />
+  <title>Rifath Al Thameem — Maintenance Planning &amp; Scheduling Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B0708;
+      --surface: #120B0D;
+      --surface-2: #180F12;
+      --cream: #F4ECE3;
+      --cream-75: rgba(244, 236, 227, 0.76);
+      --cream-50: rgba(244, 236, 227, 0.50);
+      --cream-30: rgba(244, 236, 227, 0.30);
+      --accent: #C39679;
+      --accent-soft: rgba(195, 150, 121, 0.16);
+      --crimson-glow: rgba(132, 24, 44, 0.52);
+      --crimson-deep: rgba(74, 14, 26, 0.65);
+      --border: rgba(244, 236, 227, 0.11);
+      --border-strong: rgba(244, 236, 227, 0.20);
+      --border-accent: rgba(195, 150, 121, 0.40);
+      --radius-lg: 28px;
+      --radius-md: 22px;
+      --radius-pill: 999px;
+      --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background: var(--bg);
+      color: var(--cream);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--cream);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    .font-serif {
+      font-family: 'Fraunces', Georgia, serif;
+    }
+
+    .font-mono-label {
+      font-family: 'Space Grotesk', 'Inter', sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Ambient Hero Background Glow */
+    .hero-bg-glow {
+      position: absolute;
+      top: -120px;
+      right: -80px;
+      width: 780px;
+      height: 780px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 55% 45%, rgba(138, 25, 46, 0.42) 0%, rgba(74, 14, 26, 0.18) 42%, rgba(11, 7, 8, 0) 72%);
+      pointer-events: none;
+      z-index: 0;
+      animation: ambientBreathe 9s ease-in-out infinite alternate;
+    }
+
+    .hero-bg-glow-left {
+      position: absolute;
+      top: 180px;
+      left: -220px;
+      width: 560px;
+      height: 560px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(102, 20, 36, 0.22) 0%, rgba(11, 7, 8, 0) 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    @keyframes ambientBreathe {
+      0% { transform: scale(1) translate(0, 0); opacity: 0.85; }
+      100% { transform: scale(1.08) translate(-16px, 14px); opacity: 1; }
+    }
+
+    /* Sticky Floating Pill Navbar */
+    .nav-wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      padding: 20px 24px;
+      pointer-events: none;
+      transition: padding 0.45s var(--ease-out-expo);
+    }
+
+    .nav-wrapper.scrolled {
+      padding: 14px 20px;
+    }
+
+    .site-nav {
+      pointer-events: auto;
+      width: 100%;
+      max-width: 1164px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 10px;
+      border-radius: var(--radius-pill);
+      background: transparent;
+      border: 1px solid transparent;
+      transition:
+        max-width 0.5s var(--ease-out-expo),
+        padding 0.45s var(--ease-out-expo),
+        background-color 0.45s var(--ease-out-expo),
+        border-color 0.45s var(--ease-out-expo),
+        box-shadow 0.45s var(--ease-out-expo);
+    }
+
+    .site-nav.scrolled {
+      max-width: 840px;
+      padding: 9px 12px 9px 22px;
+      background: rgba(16, 10, 12, 0.82);
+      border-color: var(--border-strong);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(244, 236, 227, 0.06);
+    }
+
+    .brand-mark {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+    }
+
+    .brand-mark em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    .nav-links {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 0.86rem;
+      font-weight: 400;
+      color: var(--cream-75);
+      padding: 6px 2px;
+      transition: color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--cream);
+    }
+
+    .nav-indicator {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 1.5px;
+      width: 0;
+      background: var(--accent);
+      border-radius: 2px;
+      transition: transform 0.42s var(--ease-out-expo), width 0.42s var(--ease-out-expo), opacity 0.3s ease;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: transform 0.28s var(--ease-out-expo), background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-pill:hover {
+      transform: translateY(-1.5px);
+    }
+
+    .btn-pill:active {
+      transform: translateY(0);
+    }
+
+    .btn-cream {
+      background: var(--cream);
+      color: var(--bg);
+    }
+
+    .btn-cream:hover {
+      background: #ffffff;
+      box-shadow: 0 10px 28px rgba(244, 236, 227, 0.16);
+    }
+
+    .btn-outline {
+      background: rgba(244, 236, 227, 0.03);
+      color: var(--cream);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      background: rgba(195, 150, 121, 0.09);
+    }
+
+    .nav-menu-btn {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      align-items: center;
+      justify-content: center;
+      color: var(--cream);
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: 78px;
+      left: 16px;
+      right: 16px;
+      z-index: 99;
+      background: rgba(18, 11, 13, 0.96);
+      border: 1px solid var(--border-strong);
+      border-radius: 22px;
+      padding: 18px;
+      backdrop-filter: blur(20px);
+      flex-direction: column;
+      gap: 6px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.98rem;
+      color: var(--cream-75);
+    }
+
+    .mobile-drawer a:hover {
+      background: rgba(244, 236, 227, 0.06);
+      color: var(--cream);
+    }
+
+    /* Eyebrow & Typography */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Space Grotesk', 'Inter', sans-serif;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 22px;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(2.85rem, 5.4vw, 5rem);
+      font-weight: 500;
+      line-height: 0.98;
+      letter-spacing: -0.025em;
+      color: var(--cream);
+      margin-top: 22px;
+    }
+
+    .hero-title em,
+    .section-title em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    .section-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(2.05rem, 3.8vw, 3.25rem);
+      font-weight: 500;
+      line-height: 1.07;
+      letter-spacing: -0.018em;
+      color: var(--cream);
+      margin-top: 14px;
+    }
+
+    /* Scroll-Triggered Reveal Animations (.reveal-el -> .in) */
+    .reveal-el {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.85s var(--ease-out-expo), transform 0.85s var(--ease-out-expo);
+      will-change: opacity, transform;
+    }
+
+    .reveal-el.in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-el.d1 { transition-delay: 0.08s; }
+    .reveal-el.d2 { transition-delay: 0.16s; }
+    .reveal-el.d3 { transition-delay: 0.24s; }
+    .reveal-el.d4 { transition-delay: 0.32s; }
+
+    /* Section 1: Hero */
+    .hero-section {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 124px 0 72px;
+      z-index: 1;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 54px;
+      align-items: center;
+    }
+
+    .hero-bio {
+      margin-top: 26px;
+      max-width: 540px;
+      font-size: 1rem;
+      line-height: 1.72;
+      color: var(--cream-75);
+      font-weight: 300;
+    }
+
+    .hero-stats {
+      margin-top: 38px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      padding-top: 26px;
+      border-top: 1px solid var(--border);
+      max-width: 540px;
+    }
+
+    .hero-stat-num {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 500;
+      color: var(--cream);
+      line-height: 1.1;
+    }
+
+    .hero-stat-label {
+      margin-top: 5px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--cream-50);
+    }
+
+    .hero-scroll-cue {
+      margin-top: 42px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--cream-50);
+      transition: color 0.25s ease;
+    }
+
+    .hero-scroll-cue:hover {
+      color: var(--accent);
+    }
+
+    .hero-scroll-cue::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: currentColor;
+      transition: width 0.3s ease;
+    }
+
+    .hero-scroll-cue:hover::before {
+      width: 38px;
+    }
+
+    /* Interactive Hero Cursor Spotlight Portrait */
+    .hero-portrait-card {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      max-height: 640px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background:
+        radial-gradient(circle at 50% 35%, #6A1727 0%, #340B14 52%, #13080B 100%);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65), 0 0 90px rgba(132, 24, 44, 0.22);
+      cursor: none;
+      user-select: none;
+      touch-action: pan-y;
+    }
+
+    .portrait-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .portrait-base-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 52% 28%, rgba(168, 34, 58, 0.52) 0%, rgba(72, 13, 25, 0.38) 46%, rgba(14, 7, 9, 0.94) 100%);
+    }
+
+    .portrait-subject {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 92%;
+      width: auto;
+      max-width: none;
+      object-fit: contain;
+      object-position: bottom center;
+      pointer-events: none;
+    }
+
+    .portrait-base .portrait-subject {
+      filter: contrast(1.04) saturate(0.95) drop-shadow(0 16px 36px rgba(0, 0, 0, 0.55));
+    }
+
+    .reveal-layer {
+      --spot-x: 50%;
+      --spot-y: 45%;
+      --spot-r: 0px;
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      -webkit-mask-image: radial-gradient(circle var(--spot-r) at var(--spot-x) var(--spot-y), #000 0%, #000 58%, rgba(0, 0, 0, 0.45) 78%, transparent 100%);
+      mask-image: radial-gradient(circle var(--spot-r) at var(--spot-x) var(--spot-y), #000 0%, #000 58%, rgba(0, 0, 0, 0.45) 78%, transparent 100%);
+      background: #0B0708;
+    }
+
+    .reveal-bg-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.62;
+      filter: contrast(1.15) saturate(1.1);
+    }
+
+    .reveal-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(195, 150, 121, 0.14) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(195, 150, 121, 0.14) 1px, transparent 1px);
+      background-size: 36px 36px;
+      mix-blend-mode: screen;
+      opacity: 0.7;
+    }
+
+    .reveal-layer .portrait-subject {
+      filter: grayscale(100%) contrast(1.26) brightness(1.06) sepia(28%) hue-rotate(336deg) saturate(1.45) drop-shadow(0 0 24px rgba(195, 150, 121, 0.4));
+    }
+
+    .reveal-hud-tag {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(11, 7, 8, 0.72);
+      border: 1px solid rgba(195, 150, 121, 0.55);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.66rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .portrait-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      background: linear-gradient(180deg, rgba(11, 7, 8, 0.05) 0%, rgba(11, 7, 8, 0) 56%, rgba(11, 7, 8, 0.86) 100%);
+      pointer-events: none;
+    }
+
+    .hero-spot {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      border: 1px solid rgba(244, 236, 227, 0.45);
+      box-shadow: 0 0 40px rgba(195, 150, 121, 0.28), inset 0 0 24px rgba(195, 150, 121, 0.12);
+      transform: translate(-50%, -50%) scale(0.4);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 4;
+      transition: opacity 0.28s ease, transform 0.32s var(--ease-out-expo);
+    }
+
+    .hero-portrait-card.revealing .hero-spot {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .hero-portrait-footer {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 20px;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      pointer-events: none;
+    }
+
+    .portrait-caption {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--cream-75);
+    }
+
+    .portrait-prompt {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .hero-portrait-card.revealing .portrait-prompt {
+      opacity: 0;
+      transform: translateX(8px);
+    }
+
+    /* Sections spacing */
+    section.content-section {
+      padding: 100px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Section 2: Career Objective */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .about-photo-frame {
+      position: relative;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: #140B0D;
+      aspect-ratio: 16 / 9;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+
+    .about-photo-frame img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center center;
+      transition: transform 0.8s var(--ease-out-expo);
+    }
+
+    .about-photo-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    .photo-pill-badge {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(11, 7, 8, 0.72);
+      border: 1px solid var(--border-strong);
+      backdrop-filter: blur(12px);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cream);
+    }
+
+    .about-copy {
+      margin-top: 22px;
+      color: var(--cream-75);
+      font-size: 1rem;
+      line-height: 1.78;
+      font-weight: 300;
+    }
+
+    .about-copy + .about-copy {
+      margin-top: 14px;
+    }
+
+    .pill-tags {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pill-tag {
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong);
+      background: rgba(244, 236, 227, 0.025);
+      font-size: 0.82rem;
+      color: var(--cream-75);
+      transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .pill-tag:hover {
+      border-color: var(--accent);
+      color: var(--cream);
+      background: var(--accent-soft);
+    }
+
+    /* Section 3: Soft Skills, Languages & Strengths (Single Rounded 3-Column Hairline Container) */
+    .section-header-split {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 28px;
+      margin-bottom: 44px;
+      flex-wrap: wrap;
+    }
+
+    .section-sub {
+      max-width: 360px;
+      color: var(--cream-50);
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    .craft-frame {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(24, 15, 18, 0.85) 0%, rgba(15, 9, 11, 0.92) 100%);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      overflow: hidden;
+    }
+
+    .craft-col {
+      padding: 38px 32px;
+      border-right: 1px solid var(--border);
+      transition: background-color 0.35s ease;
+    }
+
+    .craft-col:last-child {
+      border-right: none;
+    }
+
+    .craft-col:hover {
+      background: rgba(195, 150, 121, 0.04);
+    }
+
+    .craft-num {
+      font-family: 'Fraunces', Georgia, serif;
+      font-style: italic;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+
+    .craft-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-top: 14px;
+      color: var(--cream);
+    }
+
+    .craft-desc {
+      margin-top: 10px;
+      font-size: 0.88rem;
+      color: var(--cream-50);
+      line-height: 1.6;
+    }
+
+    .craft-list {
+      list-style: none;
+      margin-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .craft-list li {
+      font-size: 0.88rem;
+      color: var(--cream-75);
+      padding-top: 10px;
+      border-top: 1px solid rgba(244, 236, 227, 0.07);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.45;
+    }
+
+    .craft-list li::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      margin-top: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Section 4: Operational Scale Burgundy Gradient Banner */
+    .reach-banner {
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(195, 150, 121, 0.24);
+      background:
+        radial-gradient(circle at 18% 0%, rgba(150, 28, 52, 0.72) 0%, rgba(74, 14, 26, 0.45) 45%, rgba(20, 10, 13, 0.96) 100%);
+      padding: 44px 42px 48px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+
+    .reach-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid rgba(244, 236, 227, 0.12);
+      flex-wrap: wrap;
+    }
+
+    .reach-handle {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cream-75);
+    }
+
+    .reach-grid {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .reach-item {
+      padding: 6px 26px;
+      border-right: 1px solid rgba(244, 236, 227, 0.12);
+    }
+
+    .reach-item:first-child {
+      padding-left: 0;
+    }
+
+    .reach-item:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .reach-num {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(2.1rem, 3.5vw, 3.25rem);
+      font-weight: 500;
+      line-height: 1.05;
+      color: var(--cream);
+    }
+
+    .reach-label {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--cream-75);
+      line-height: 1.5;
+    }
+
+    /* Section 5: Qualifications & Certifications (3 Dark Bordered Cards) */
+    .insights-grid {
+      margin-top: 44px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .dark-card {
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 34px 30px;
+      transition: transform 0.35s var(--ease-out-expo), border-color 0.3s ease;
+    }
+
+    .dark-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-accent);
+    }
+
+    .card-kicker {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 22px;
+    }
+
+    .metric-pair {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .metric-big {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 500;
+      line-height: 1.15;
+      color: var(--cream);
+    }
+
+    .metric-sub {
+      margin-top: 4px;
+      font-size: 0.85rem;
+      color: var(--cream-50);
+      line-height: 1.5;
+    }
+
+    .dash-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .dash-list li {
+      position: relative;
+      padding-left: 20px;
+      font-size: 0.89rem;
+      color: var(--cream-75);
+      line-height: 1.55;
+    }
+
+    .dash-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    /* Section 6: Work Experience (2x2 Grid of All 4 Exact Roles from CV) */
+    .roles-grid {
+      margin-top: 44px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .role-card {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      padding: 36px 34px;
+      transition: transform 0.35s var(--ease-out-expo), border-color 0.3s ease;
+    }
+
+    .role-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-accent);
+    }
+
+    .role-card.featured {
+      background:
+        radial-gradient(circle at 12% 0%, rgba(132, 24, 44, 0.42) 0%, rgba(30, 12, 16, 0.95) 65%);
+      border-color: rgba(195, 150, 121, 0.24);
+    }
+
+    .role-card.neutral {
+      background: var(--surface);
+    }
+
+    .role-period {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .role-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 500;
+      line-height: 1.2;
+      margin-top: 10px;
+      color: var(--cream);
+    }
+
+    .role-org {
+      margin-top: 6px;
+      font-size: 0.92rem;
+      color: var(--cream-75);
+      font-weight: 500;
+    }
+
+    .role-projects-label {
+      margin-top: 18px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .role-projects {
+      margin-top: 6px;
+      font-size: 0.9rem;
+      color: var(--cream-75);
+      line-height: 1.62;
+    }
+
+    /* Section 7: Roles & Responsibilities + Responsibilities Handled (Interactive Tabbed Bento) */
+    .tab-bar {
+      display: inline-flex;
+      gap: 8px;
+      padding: 6px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      margin-top: 26px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      padding: 10px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--cream-75);
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--cream);
+      color: var(--bg);
+    }
+
+    .tab-panel {
+      display: none;
+      margin-top: 30px;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+    }
+
+    .bento-col {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .bento-photo {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      position: relative;
+      aspect-ratio: 3 / 4;
+      min-height: 440px;
+      flex: 1;
+    }
+
+    .bento-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      transition: transform 0.8s var(--ease-out-expo);
+    }
+
+    .bento-photo:hover img {
+      transform: scale(1.04);
+    }
+
+    .bento-photo-label {
+      position: absolute;
+      left: 22px;
+      bottom: 20px;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(11, 7, 8, 0.72);
+      border: 1px solid var(--border-strong);
+      backdrop-filter: blur(10px);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cream);
+    }
+
+    .quote-card {
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(195, 150, 121, 0.28);
+      background:
+        radial-gradient(circle at 85% 15%, rgba(148, 28, 50, 0.65) 0%, rgba(56, 12, 22, 0.65) 55%, rgba(18, 9, 12, 0.96) 100%);
+      padding: 36px 34px;
+    }
+
+    .quote-text {
+      font-family: 'Fraunces', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.28rem, 2vw, 1.65rem);
+      line-height: 1.42;
+      color: var(--cream);
+      margin-top: 14px;
+    }
+
+    .quote-text span {
+      color: var(--accent);
+    }
+
+    .resp-two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    /* Section 8: Specialized Contractors (3x3 Interactive Bordered Grid) */
+    .partners-layout {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .partners-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .partner-tile {
+      padding: 30px 16px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background-color 0.28s ease, color 0.28s ease;
+    }
+
+    .partner-tile:nth-child(3n) {
+      border-right: none;
+    }
+
+    .partner-tile:nth-child(n+7) {
+      border-bottom: none;
+    }
+
+    .partner-tile:hover,
+    .partner-tile.active {
+      background: rgba(195, 150, 121, 0.09);
+    }
+
+    .partner-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.02rem;
+      font-weight: 500;
+      color: var(--cream);
+    }
+
+    .partner-cat {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.64rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--cream-50);
+    }
+
+    .partner-detail-box {
+      margin-top: 20px;
+      padding: 16px 20px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: rgba(244, 236, 227, 0.025);
+      font-size: 0.88rem;
+      color: var(--cream-75);
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      transition: border-color 0.25s ease;
+    }
+
+    /* Section 9: Contact CTA Card */
+    .cta-card {
+      position: relative;
+      border-radius: 32px;
+      border: 1px solid rgba(195, 150, 121, 0.24);
+      background:
+        radial-gradient(ellipse 68% 58% at 50% -10%, rgba(142, 26, 48, 0.62) 0%, rgba(44, 11, 18, 0.45) 45%, rgba(14, 9, 11, 0.98) 100%);
+      padding: 78px 36px 56px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .cta-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(2.25rem, 4.6vw, 3.8rem);
+      font-weight: 500;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      max-width: 680px;
+      margin: 18px auto 0;
+    }
+
+    .cta-title em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    .cta-sub {
+      max-width: 520px;
+      margin: 18px auto 0;
+      color: var(--cream-75);
+      font-size: 0.96rem;
+    }
+
+    .cta-buttons {
+      margin-top: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .cta-buttons .btn-pill {
+      padding: 13px 28px;
+      font-size: 0.92rem;
+    }
+
+    .contact-strip {
+      margin-top: 52px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(244, 236, 227, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px 30px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+      color: var(--cream-75);
+    }
+
+    .contact-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .contact-chip:hover {
+      color: var(--accent);
+      background: rgba(244, 236, 227, 0.04);
+    }
+
+    /* Footer */
+    footer {
+      padding: 36px 0 46px;
+      border-top: 1px solid var(--border);
+      margin-top: 40px;
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-style: italic;
+      font-size: 1.1rem;
+      color: var(--cream);
+    }
+
+    .footer-meta {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: var(--cream-50);
+    }
+
+    /* CV Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(7, 4, 5, 0.82);
+      backdrop-filter: blur(12px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      width: 100%;
+      max-width: 740px;
+      max-height: 86vh;
+      overflow-y: auto;
+      border-radius: 26px;
+      border: 1px solid var(--border-strong);
+      background: #140C0E;
+      padding: 34px;
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.75);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: var(--cream-75);
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      border-color: var(--accent);
+      color: var(--cream);
+    }
+
+    .cv-block {
+      margin-top: 22px;
+    }
+
+    .cv-block h4 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .cv-entry {
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(244, 236, 227, 0.07);
+    }
+
+    .cv-entry:last-child {
+      border-bottom: none;
+    }
+
+    .cv-entry-title {
+      font-weight: 500;
+      color: var(--cream);
+      font-size: 0.94rem;
+    }
+
+    .cv-entry-sub {
+      font-size: 0.84rem;
+      color: var(--cream-50);
+      margin-top: 3px;
+      line-height: 1.5;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 26px;
+      left: 50%;
+      transform: translate(-50%, 16px);
+      z-index: 300;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      background: var(--cream);
+      color: var(--bg);
+      font-size: 0.86rem;
+      font-weight: 500;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease, transform 0.32s var(--ease-out-expo);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 980px) {
+      .hero-grid,
+      .about-grid,
+      .bento-grid,
+      .partners-layout,
+      .resp-two-col {
+        grid-template-columns: 1fr;
+        gap: 34px;
+      }
+
+      .hero-portrait-card {
+        max-width: 460px;
+        margin: 0 auto;
+        cursor: pointer;
+      }
+
+      .craft-frame,
+      .insights-grid,
+      .roles-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .craft-col {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .craft-col:last-child {
+        border-bottom: none;
+      }
+
+      .reach-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 0;
+      }
+
+      .reach-item:nth-child(2n) {
+        border-right: none;
+      }
+
+      .reach-item:nth-child(odd) {
+        padding-left: 0;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-links {
+        display: none;
+      }
+
+      .nav-menu-btn {
+        display: inline-flex;
+      }
+
+      .container {
+        padding: 0 18px;
+      }
+
+      section.content-section {
+        padding: 72px 0;
+      }
+
+      .hero-section {
+        padding: 106px 0 56px;
+        min-height: auto;
+      }
+
+      .hero-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .hero-stat-num {
+        font-size: 1.35rem;
+      }
+
+      .reach-banner,
+      .role-card,
+      .quote-card,
+      .cta-card {
+        padding: 32px 22px;
+      }
+
+      .partners-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .partner-tile:nth-child(3n) {
+        border-right: 1px solid var(--border);
+      }
+
+      .partner-tile:nth-child(2n) {
+        border-right: none;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="hero-bg-glow" aria-hidden="true"></div>
+  <div class="hero-bg-glow-left" aria-hidden="true"></div>
+
+  <!-- Sticky Morphing Pill Navigation -->
+  <div class="nav-wrapper" id="navWrapper">
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+      <a href="#top" class="brand-mark">Rifath <em>Al Thameem</em></a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link" data-section="about">Objective</a>
+        <a href="#services" class="nav-link" data-section="services">Experience</a>
+        <a href="#experience" class="nav-link" data-section="experience">Responsibilities</a>
+        <a href="#audience" class="nav-link" data-section="audience">Qualifications</a>
+        <a href="#specialties" class="nav-link" data-section="specialties">Skills</a>
+        <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#collab" class="btn-pill btn-cream">Let's talk</a>
+        <button type="button" class="nav-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#about" class="mobile-link">Objective</a>
+    <a href="#services" class="mobile-link">Experience</a>
+    <a href="#experience" class="mobile-link">Responsibilities</a>
+    <a href="#audience" class="mobile-link">Qualifications</a>
+    <a href="#specialties" class="mobile-link">Skills</a>
+    <a href="#brands" class="mobile-link">Contractors</a>
+    <a href="#collab" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- 1. HERO SECTION -->
+  <header class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow reveal-el">Planning Engineer – Maintenance · Dubai, UAE · 6 Years Experience</div>
+          <h1 class="hero-title reveal-el d1">
+            Rifath Al Thameem, <em>Maintenance Planning Engineer.</em>
+          </h1>
+          <p class="hero-bio reveal-el d2">
+            Engineer – Maintenance Planning &amp; Scheduling (Emirates Terminals FM, Special Airport Systems &amp; Airfield Infrastructures) at Farnek Services, Dubai Airports. Society of Engineers – UAE Affiliated.
+          </p>
+
+          <div class="hero-stats reveal-el d3">
+            <div>
+              <div class="hero-stat-num">1000+</div>
+              <div class="hero-stat-label">Staff Managed (DXB)</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">T1, 2 &amp; 3</div>
+              <div class="hero-stat-label">Dubai Int'l Airports</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">200</div>
+              <div class="hero-stat-label">Staff Supervised (FM)</div>
+            </div>
+          </div>
+
+          <a href="#about" class="hero-scroll-cue reveal-el d4">Scroll</a>
+        </div>
+
+        <!-- Interactive Cursor Spotlight Portrait (Reference Signature Animation) -->
+        <div class="reveal-el d2">
+          <div class="hero-portrait-card" id="heroPortrait" aria-label="Interactive portrait — move cursor over image to reveal engineering blueprint layer">
+            <div class="portrait-layer portrait-base">
+              <div class="portrait-base-bg"></div>
+              <img src="assets/rifath-profile.webp" alt="Rifath Al Thameem portrait" class="portrait-subject" />
+            </div>
+
+            <div class="reveal-layer" id="revealLayer" aria-hidden="true">
+              <img src="assets/airport-dusk.webp" alt="" class="reveal-bg-photo" />
+              <div class="reveal-grid-overlay"></div>
+              <img src="assets/rifath-profile.webp" alt="" class="portrait-subject" />
+              <div class="reveal-hud-tag">DA IBM MAXIMO 7.6 · DXB</div>
+            </div>
+
+            <div class="portrait-vignette"></div>
+            <div class="hero-spot" id="heroSpot" aria-hidden="true"></div>
+
+            <div class="hero-portrait-footer">
+              <span class="portrait-caption">Dubai – United Arab Emirates</span>
+              <span class="portrait-prompt" id="revealPrompt">Move to reveal →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. CAREER OBJECTIVE (Verbatim from CV) -->
+    <section id="about" class="content-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-photo-frame reveal-el">
+            <img src="assets/about-portrait.webp" alt="Rifath Al Thameem — Maintenance Planning Engineer" />
+            <span class="photo-pill-badge">Society of Engineers – UAE</span>
+          </div>
+
+          <div class="reveal-el d1">
+            <div class="eyebrow">Career Objective</div>
+            <h2 class="section-title">Infrastructure, residential &amp; <em>aviation excellence.</em></h2>
+            <p class="about-copy">
+              To work with maximum potential in a challenging and dynamic environment, with an opportunity of working with diverse groups of people and enhancing my professional skills with utmost sincerity for the growth of the organization and learning and gain experience for career growth with an extensive knowledge and excelled in infrastructure, residential and aviation sectors with around 6 years of experience in well reputed entities.
+            </p>
+            <p class="about-copy">
+              <strong>Planning Engineer – Maintenance</strong> (Emirates Terminals FM, Special Airport Systems &amp; Airfield Infrastructures) · Location: <strong>Dubai – United Arab Emirates</strong> · Valid Driving License – UAE &amp; India (Light Vehicle).
+            </p>
+
+            <div class="pill-tags">
+              <span class="pill-tag">Society of Engineers – UAE Affiliated</span>
+              <span class="pill-tag">DA IBM Maximo 7.6</span>
+              <span class="pill-tag">FSI Go – Concept Evolution</span>
+              <span class="pill-tag">Valid UAE &amp; India License</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WORK EXPERIENCE (All 4 Exact Roles & Projects from CV) -->
+    <section id="services" class="content-section">
+      <div class="container">
+        <div class="section-header-split reveal-el">
+          <div>
+            <div class="eyebrow">Work Experience</div>
+            <h2 class="section-title">Four roles across <em>Dubai, Abu Dhabi &amp; Chennai.</em></h2>
+          </div>
+          <p class="section-sub">
+            Exact designations, employers, durations, and project portfolios from Rifath's CV.
+          </p>
+        </div>
+
+        <div class="roles-grid">
+          <article class="role-card featured reveal-el d1">
+            <div class="role-period">December 2022 – Present</div>
+            <h3 class="role-title">Engineer – Maintenance Planning &amp; Scheduling</h3>
+            <div class="role-org">FARNEK SERVICES, DUBAI AIRPORTS · Emirates Terminals FM, Special Airport Systems &amp; Airfield Infrastructures</div>
+            <div class="role-projects-label">Projects</div>
+            <p class="role-projects">
+              Dubai International Airports – Terminal 1, 2 &amp; 3 – Special Airport Systems, Structured Cable Networks, Airfield Lighting, Airfield Civil Works, Motor Transports &amp; Contractors.
+            </p>
+          </article>
+
+          <article class="role-card neutral reveal-el d2">
+            <div class="role-period">June 2022 – November 2022</div>
+            <h3 class="role-title">Facilities Engineer</h3>
+            <div class="role-org">SERVCO FACILITY MANAGEMENT, ABU DHABI</div>
+            <div class="role-projects-label">Projects</div>
+            <p class="role-projects">
+              Marina Bay C2 Tower - Al Reem Island; Embassy of Georgia; Al Sahel &amp; Al Sawari Tower; Asayel Compound; M43 Staff Accommodation; ADCP – Bldg. 5935.
+            </p>
+          </article>
+
+          <article class="role-card neutral reveal-el d1">
+            <div class="role-period">September 2020 – June 2022</div>
+            <h3 class="role-title">Maintenance Planner</h3>
+            <div class="role-org">EJADAH ASSET MANAGEMENT GROUP, ABU DHABI</div>
+            <div class="role-projects-label">Projects</div>
+            <p class="role-projects">
+              Al Hudayriyat Island (Leisure and Entertainment District) – Marsana, Hudayriyat Beach, Bab Al Nojoum, 321 Sports, Air Dome, OCR &amp; Bike Park, Circuit X, Cycle Track (18 km Radius).
+            </p>
+          </article>
+
+          <article class="role-card neutral reveal-el d2">
+            <div class="role-period">May 2019 – Dec 2019</div>
+            <h3 class="role-title">Electrical Engineer – Trainee</h3>
+            <div class="role-org">IDEAL EQUIPMENTS, CHENNAI</div>
+            <div class="role-projects-label">Projects</div>
+            <p class="role-projects">
+              Multispecialty Hospitals in Chennai — electrical engineering training and hospital systems support.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OPERATIONAL SCALE BANNER (Burgundy Gradient) -->
+    <section id="reach" class="content-section">
+      <div class="container">
+        <div class="reach-banner reveal-el">
+          <div class="reach-top">
+            <div class="eyebrow">Operational Scale</div>
+            <div class="reach-handle">Dubai Airports · Al Hudayriyat Island</div>
+          </div>
+
+          <div class="reach-grid">
+            <div class="reach-item">
+              <div class="reach-num"><span class="count-up" data-target="1000">1000</span>+</div>
+              <div class="reach-label">Staff managed across all sections (in-house &amp; outsourced contracts) via IBM DA Maximo</div>
+            </div>
+            <div class="reach-item">
+              <div class="reach-num">T1, 2 &amp; 3</div>
+              <div class="reach-label">Dubai International Airports terminals, airfield lighting &amp; special systems</div>
+            </div>
+            <div class="reach-item">
+              <div class="reach-num"><span class="count-up" data-target="200">200</span></div>
+              <div class="reach-label">Hard &amp; Soft Services staff supervised (20 Supervisors, 30 Technicians, 150 Cleaners)</div>
+            </div>
+            <div class="reach-item">
+              <div class="reach-num"><span class="count-up" data-target="5">5</span>-Week</div>
+              <div class="reach-label">Proactive look-ahead planning cycle covering backlogs, PPM, tools &amp; PTW</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ROLES & RESPONSIBILITIES + RESPONSIBILITIES HANDLED (Interactive Tabs) -->
+    <section id="experience" class="content-section">
+      <div class="container">
+        <div class="reveal-el">
+          <div class="eyebrow">Responsibilities</div>
+          <h2 class="section-title">Roles &amp; <em>responsibilities handled.</em></h2>
+          <div class="tab-bar" role="tablist" aria-label="Responsibility sections">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-aviation">Roles &amp; Responsibilities (Dubai Airports)</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-fm">Responsibilities Handled (FM &amp; Site Ops)</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Roles & Responsibilities (All points from CV Pages 1–3) -->
+        <div class="tab-panel active" id="tab-aviation" role="tabpanel">
+          <div class="bento-grid">
+            <div class="bento-col">
+              <div class="dark-card reveal-el d1">
+                <div class="card-kicker">Airport Systems, Closures &amp; Compliance</div>
+                <ul class="dash-list">
+                  <li>Manage integration and optimization of CCTV, Security Access Control Systems, Inline Screening X-Ray Systems, Explosive Tracing Devices, Audio &amp; Video Systems, Airfield Lighting, infrastructure &amp; security systems, structured cable network, MEP Assets, FF, FDS, and BMS.</li>
+                  <li>Coordinate with vendors and third-party service providers to ensure SLAs are met and all systems remain up-to-date and compliant with regulatory standards.</li>
+                  <li>Implement and manage system upgrades from planning to execution, arranging stand closures, gate closures, runway closures, taxiway closures, MEWP access machines, and asset outages with minimal disruption.</li>
+                  <li>Ensure compliance with security, safety, and aviation regulations, reducing operational risks related to Dubai Airport Police surveillance and Immigration security across Landside and Airside premises.</li>
+                  <li>Deal with stakeholders including Emirates Airlines, Dubai Duty Free (DDF), Marhaba Lounge, and Dubai International Hotel for maintenance requests with Airport Police, Baggage Handling System (BHS), and T-OPS permissions.</li>
+                  <li>Execute weekly Safety Walk Inspections in airport premises and raise Service Requests to ensure safety, normal asset life, and service availability.</li>
+                </ul>
+              </div>
+
+              <div class="bento-photo reveal-el d2">
+                <img src="assets/bento-aviation.webp" alt="Rifath Al Thameem — Precision Planning at Dubai Airports" />
+                <span class="bento-photo-label">Landside &amp; Airside Readiness · DXB</span>
+              </div>
+            </div>
+
+            <div class="bento-col">
+              <div class="quote-card reveal-el d1">
+                <div class="card-kicker">Planning &amp; Scheduling Scope</div>
+                <p class="quote-text">
+                  Managing <span>1000+ staff</span> across Emirates Terminals FM, Airfield Lighting, Airfield Civil Works, Passenger Motor Transports, Mobile Access Machines, Special Airport Systems &amp; Structured Cabling Network using <span>IBM DA Maximo</span>.
+                </p>
+              </div>
+
+              <div class="dark-card reveal-el d2" style="flex: 1;">
+                <div class="card-kicker">Planning, Budgeting &amp; KPI Control</div>
+                <ul class="dash-list">
+                  <li>Prepare 5-week look-ahead plans with proactive scheduling for backlogs, PPM, inspection, CBM, corrective, modification, project, service, and breakdown works along with resources, materials, tools, access machines, and PTW.</li>
+                  <li>Manage weekly budgeting for resources, manpower, spares, and equipment usage across the terminal against yearly forecasted vs. consumption.</li>
+                  <li>Conduct Review of Existing Maintenance (REM) — revising and creating maintenance job plans, routes, PM frequencies, manhours, and workloads with SMEs and REs to improve budget and savings.</li>
+                  <li>Allocate and balance weekly planned workloads per shift pattern using Visual Planner and Scheduler, derive yearly manpower capacity planning, and prepare Monthly Duty Rosters covering Annual &amp; Emergency Leave.</li>
+                  <li>Track Planned vs. Actual Variance (including travel time, permission issues, and asset delays), oversee work order execution with Shift Team Leaders and Duty Engineers, and monitor KPI Metrics.</li>
+                  <li>Update asset induction, withdrawal, and transfers in Maximo; ensure Supply Chain material arrangement for weekly packet release; handled Asset Hand Back Projects from Serco to Enova (HVAC, Plumbing, Civil, LV &amp; UPS).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Responsibilities Handled (All 11 points from CV Pages 3–4) -->
+        <div class="tab-panel" id="tab-fm" role="tabpanel">
+          <div class="resp-two-col">
+            <div class="dark-card">
+              <div class="card-kicker">Mobilization, CAFM &amp; Client Reporting</div>
+              <ul class="dash-list">
+                <li>Coordinating with the team for site Mobilization and Snagging Report Preparation of Civil &amp; MEP.</li>
+                <li>Preparation of Maximo Asset &amp; Location List, Job Plan, and PPM Planner for the assets and tasks of Hard &amp; Soft Services at site.</li>
+                <li>Follow up and closing Work Orders &amp; Service Requests using FSI / Maximo within SLAs — Corrective Maintenance (CM), Reactive Maintenance (RM), and Planned Preventive Maintenance (PPM) – CAFM.</li>
+                <li>Responsible for Client Weekly Report, Monthly Report, Monthly Pre-Planned Report, Tenant Violation Report, Technical Report, and Monthly PPM Task Completion Report of Hard &amp; Soft Services.</li>
+                <li>Raising Defect Notifications to multiple contractors, following up on rectification of escalated defects, and maintaining the track register for the Defect Liability Period.</li>
+                <li>Proper follow-ups for raised PRs with the procurement team for LPOs to avoid any delay in work or material delivery from service providers or suppliers.</li>
+              </ul>
+            </div>
+
+            <div class="dark-card">
+              <div class="card-kicker">FM Contractors, Utilities &amp; 200-Staff Supervision</div>
+              <ul class="dash-list">
+                <li>Handling performance management of FM Service contractors across Air Dome &amp; High-Level Cleaning, Pest Control, Medical Services, Lifeguards, Landscaping, Water Supply, Waste Management, and Energy / Water Meter Readings.</li>
+                <li>Monitoring Daily Utilities Management (Diesel, Sweet, Irrigation, Sewage Water Consumption) &amp; Waste Management (General, Recycling, Landscaping, Stone &amp; Wood Waste Segregation).</li>
+                <li>Responsible for work order creation and closing for store consumable material issuance for Hard &amp; Soft Services, assisting Line Manager in review and client submission.</li>
+                <li>Supervised Team Management, Work Deployment, and task assignment for Hard &amp; Soft Services — 200 Staffs (20 Supervisors, 30 Technicians, and 150 Cleaners) per client requirements.</li>
+                <li>Monitoring Monthly End-User Consumables Cost from Store Management and following up with suppliers for materials &amp; machinery services (Sweeper Machines, Tractor with Beach Rack Machines, Club Cars, Blower, Scrubber, Fogger Machines).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. QUALIFICATIONS & CERTIFICATIONS (Exact Details from CV Page 4) -->
+    <section id="audience" class="content-section">
+      <div class="container">
+        <div class="reveal-el">
+          <div class="eyebrow">Qualifications &amp; Certifications</div>
+          <h2 class="section-title">Academic record &amp; <em>professional recognition.</em></h2>
+        </div>
+
+        <div class="insights-grid">
+          <div class="dark-card reveal-el d1">
+            <div class="card-kicker">Higher Education</div>
+            <div class="metric-pair">
+              <div>
+                <div class="metric-big">PG Diploma in MEP</div>
+                <div class="metric-sub">Asset Management — Unique MEP Engineering Academy · August 2019 · First Class</div>
+              </div>
+              <div>
+                <div class="metric-big">B.E. Electrical &amp; Electronics</div>
+                <div class="metric-sub">Anna University · April 2019 · First Class with 7.83 Grade</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dark-card reveal-el d2">
+            <div class="card-kicker">Schooling</div>
+            <div class="metric-pair">
+              <div>
+                <div class="metric-big">86.8 Percent</div>
+                <div class="metric-sub">High School — ARR Matriculation Higher Secondary School · March 2015</div>
+              </div>
+              <div>
+                <div class="metric-big">95.8 Percent</div>
+                <div class="metric-sub">Secondary School — Sri Sankara Matriculation Higher Secondary School · April 2013</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dark-card reveal-el d3">
+            <div class="card-kicker">Certifications &amp; Awards</div>
+            <ul class="dash-list">
+              <li>Society of Engineers – UAE Affiliated</li>
+              <li>Certificate of Appreciation for Best Planning in Engineering Services &amp; FM in Dubai Airports – 2024</li>
+              <li>Best Planner / Scheduler – Midyear Appreciation "FMAS" 2024 – Dubai Airports</li>
+              <li>BICSc – Hand Hygiene, Chemical Hazard, PPE, Color Coding</li>
+              <li>COSHH Risk Assessor Certification, Fire Safety Induction</li>
+              <li>Best Performer of UAE Tour 2021 – Abu Dhabi Sports Council</li>
+              <li>Best Employee of Ejadah – Ejadah Asset Management Group</li>
+              <li>Certified Industrial Electrical Training – Michelin Pvt. Ltd.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SOFT SKILLS, LANGUAGES & STRENGTHS (Exact 3-Column Hairline Container) -->
+    <section id="specialties" class="content-section">
+      <div class="container">
+        <div class="section-header-split reveal-el">
+          <div>
+            <div class="eyebrow">Skills, Languages &amp; Strengths</div>
+            <h2 class="section-title">Systems, languages &amp; <em>core strengths.</em></h2>
+          </div>
+          <p class="section-sub">
+            Exact technical platforms, language proficiencies, and leadership strengths listed in the CV.
+          </p>
+        </div>
+
+        <div class="craft-frame reveal-el d1">
+          <article class="craft-col">
+            <div class="craft-num">01</div>
+            <h3 class="craft-title">Soft Skills &amp; Platforms</h3>
+            <p class="craft-desc">Enterprise CAFM, document control, ERP, and engineering software tools.</p>
+            <ul class="craft-list">
+              <li>DA IBM Maximo 7.6</li>
+              <li>FSI Go – Concept Evolution</li>
+              <li>Vendor Cafe</li>
+              <li>MS Office (Excel, PowerPoint, Word, Outlook)</li>
+              <li>Aconex</li>
+              <li>Oracle</li>
+              <li>AutoCAD</li>
+            </ul>
+          </article>
+
+          <article class="craft-col">
+            <div class="craft-num">02</div>
+            <h3 class="craft-title">Languages &amp; License</h3>
+            <p class="craft-desc">Multilingual operational communication and UAE/India driving credentials.</p>
+            <ul class="craft-list">
+              <li>English — Read, Write &amp; Speak (Professional)</li>
+              <li>Tamil — Read, Write &amp; Speak (Native)</li>
+              <li>Hindi — Read, Write &amp; Speak (Work Proficiency)</li>
+              <li>Malayalam — Speak (Beginner)</li>
+              <li>Valid Driving License — UAE &amp; India (Light Vehicle)</li>
+            </ul>
+          </article>
+
+          <article class="craft-col">
+            <div class="craft-num">03</div>
+            <h3 class="craft-title">Strengths</h3>
+            <p class="craft-desc">Leadership, operational discipline, and stakeholder management qualities.</p>
+            <ul class="craft-list">
+              <li>Self-Motivated, Focused and Forward</li>
+              <li>Performance Monitoring and Reporting</li>
+              <li>Airport Operations Management</li>
+              <li>Contracts and Stakeholder Management</li>
+              <li>Leadership, Budgeting &amp; Resource Management</li>
+              <li>Quick Learner, Time Management &amp; Work Under Pressure</li>
+              <li>Good Team Management, Dedicated &amp; Positive Attitude</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SPECIALIZED CONTRACTORS (Exact 9 Contractors from CV Page 2) -->
+    <section id="brands" class="content-section">
+      <div class="container">
+        <div class="partners-layout">
+          <div class="reveal-el">
+            <div class="eyebrow">Specialized Contractors</div>
+            <h2 class="section-title">Contractors managed <em>by job allocation &amp; execution.</em></h2>
+            <p class="about-copy" style="margin-top: 16px;">
+              Exact specialized contractors coordinated at Dubai International Airports (plus Luxury Carts and Union Scaffolding). Select any tile to inspect scope.
+            </p>
+            <div class="partner-detail-box" id="partnerDetail">
+              Select a specialized contractor tile to inspect coordination scope.
+            </div>
+          </div>
+
+          <div class="partners-grid reveal-el d1" id="partnersGrid">
+            <button type="button" class="partner-tile active" data-detail="Schneider: Managed via job allocation, weekly schedule execution, and SLA compliance across Dubai Airports terminal systems.">
+              <span class="partner-name">Schneider</span>
+              <span class="partner-cat">Specialized Contractor</span>
+            </button>
+            <button type="button" class="partner-tile" data-detail="Siemens: Specialized contractor job allocation, preventive maintenance scheduling, and post-work KPI verification.">
+              <span class="partner-name">Siemens</span>
+              <span class="partner-cat">Specialized Contractor</span>
+            </button>
+            <button type="button" class="partner-tile" data-detail="Johnson Control International: Building management, security, and terminal controls job allocation and execution tracking.">
+              <span class="partner-name">Johnson Control Int'l</span>
+              <span class="partner-cat">Specialized Contractor</span>
+            </button>
+            <button type="button" class="partner-tile" data-detail="Smith Detections: Inline Screening X-Ray Systems and Explosive Tracing Devices scheduled under Airport Police and T-OPS permissions.">
+              <span class="partner-name">Smith Detections</span>
+              <span class="partner-cat">Screening Systems</span>
+            </button>
+            <button type="button" class="partner-tile" data-detail="Rapiscan: Aviation security screening systems maintenance planning and minimal-disruption slot execution.">
+              <span class="partner-name">Rapiscan</span>
+              <span class="partner-cat">Screening Systems</span>
+            </button>
+            <button type="button" class="partner-tile" data-detail="ATRS: Automated Tray Return Systems maintenance job allocation and coordination within terminal operational windows.">
+              <span class="partner-name">ATRS</span>
+              <span class="partner-cat">Terminal Systems</span>
+            </button>
+            <button type="button" class="partner-tile" data-detail="Rosenbauer: Specialized airport fleet and fire/airfield equipment maintenance scheduling and execution.">
+              <span class="partner-name">Rosenbauer</span>
+              <span class="partner-cat">Airfield Fleet</span>
+            </button>
+            <button type="button" class="partner-tile" data-detail="Emirates Transport: Passenger Motor Transports & fleet maintenance scheduling alongside Luxury Carts and Union Scaffolding.">
+              <span class="partner-name">Emirates Transport</span>
+              <span class="partner-cat">Motor Transports</span>
+            </button>
+            <button type="button" class="partner-tile" data-detail="Nuctech: Security inspection and screening asset scheduling, permit coordination, and SLA compliance tracking.">
+              <span class="partner-name">Nuctech</span>
+              <span class="partner-cat">Inspection Tech</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT / CTA SECTION -->
+    <section id="collab" class="content-section">
+      <div class="container">
+        <div class="cta-card reveal-el">
+          <div class="eyebrow">Contact</div>
+          <h2 class="cta-title">Let's connect for your <em>next opportunity.</em></h2>
+          <p class="cta-sub">
+            Dubai – United Arab Emirates · Engineer – Maintenance Planning &amp; Scheduling · Society of Engineers – UAE Affiliated.
+          </p>
+
+          <div class="cta-buttons">
+            <a href="mailto:rifayath.al.thameem@outlook.com" class="btn-pill btn-cream" id="emailBtn">Email me</a>
+            <a href="Rifath_Al_Thameem_CV.pdf" download="Rifath_Al_Thameem_CV.pdf" class="btn-pill btn-outline" id="downloadCvBtn">Download Resume (PDF) ↓</a>
+            <button type="button" class="btn-pill btn-outline" id="openCvBtn">View Full CV</button>
+            <a href="https://www.linkedin.com/in/rifath-al-thameem" target="_blank" rel="noopener noreferrer" class="btn-pill btn-outline">LinkedIn ↗</a>
+          </div>
+
+          <div class="contact-strip">
+            <button type="button" class="contact-chip" data-copy="+971581829779">+971 58182 9779</button>
+            <button type="button" class="contact-chip" data-copy="rifayath.al.thameem@outlook.com">rifayath.al.thameem@outlook.com</button>
+            <a href="https://www.linkedin.com/in/rifath-al-thameem" target="_blank" rel="noopener noreferrer" class="contact-chip">www.linkedin.com/in/rifath-al-thameem</a>
+            <span class="contact-chip">Dubai – United Arab Emirates</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-row">
+        <div class="footer-name">Rifath Al Thameem</div>
+        <div class="footer-meta">Portfolio · 2026 · Dubai – United Arab Emirates</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full CV Summary Modal -->
+  <div class="modal-backdrop" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <div class="eyebrow">Curriculum Vitae</div>
+          <h3 class="font-serif" id="cvModalTitle" style="font-size: 1.75rem; margin-top: 8px; font-weight: 500;">Rifath Al Thameem</h3>
+          <p style="font-size: 0.86rem; color: var(--cream-50); margin-top: 4px;">Planning Engineer – Maintenance · +971 58182 9779 · rifayath.al.thameem@outlook.com · Dubai, UAE</p>
+          <div style="margin-top: 14px;"><a href="Rifath_Al_Thameem_CV.pdf" download="Rifath_Al_Thameem_CV.pdf" class="btn-pill btn-cream" id="modalDownloadCvBtn" style="padding: 8px 18px; font-size: 0.82rem;">Download Updated CV (PDF) ↓</a></div>
+        </div>
+        <button type="button" class="modal-close" id="closeCvBtn" aria-label="Close CV modal">×</button>
+      </div>
+
+      <div class="cv-block">
+        <h4>Work Experience</h4>
+        <div class="cv-entry">
+          <div class="cv-entry-title">Engineer – Maintenance Planning &amp; Scheduling · FARNEK SERVICES, DUBAI AIRPORTS</div>
+          <div class="cv-entry-sub">December 2022 – Present · Dubai International Airports – Terminal 1, 2 &amp; 3 – Special Airport Systems, Structured Cable Networks, Airfield Lighting, Airfield Civil Works, Motor Transports &amp; Contractors</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-title">Facilities Engineer · SERVCO FACILITY MANAGEMENT, ABU DHABI</div>
+          <div class="cv-entry-sub">June 2022 – November 2022 · Marina Bay C2 Tower - Al Reem Island; Embassy of Georgia; Al Sahel &amp; Al Sawari Tower; Asayel Compound; M43 Staff Accommodation; ADCP – Bldg. 5935</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-title">Maintenance Planner · EJADAH ASSET MANAGEMENT GROUP, ABU DHABI</div>
+          <div class="cv-entry-sub">September 2020 – June 2022 · Al Hudayriyat Island (Leisure and Entertainment District) – Marsana, Hudayriyat Beach, Bab Al Nojoum, 321 Sports, Air Dome, OCR &amp; Bike Park, Circuit X, Cycle Track (18 km Radius)</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-title">Electrical Engineer - Trainee · IDEAL EQUIPMENTS, CHENNAI</div>
+          <div class="cv-entry-sub">May 2019 – Dec 2019 · Multispecialty Hospitals in Chennai</div>
+        </div>
+      </div>
+
+      <div class="cv-block">
+        <h4>Qualifications</h4>
+        <div class="cv-entry">
+          <div class="cv-entry-title">PG Diploma in MEP (Asset Management) — Unique MEP Engineering Academy (August 2019 · First Class)</div>
+          <div class="cv-entry-sub">Bachelor of Engineering – Electrical &amp; Electronics — Anna University (April 2019 · First Class with 7.83 Grade)</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-title">High School — ARR Matriculation Higher Secondary School (March 2015 · 86.8 Percent)</div>
+          <div class="cv-entry-sub">Secondary School — Sri Sankara Matriculation Higher Secondary School (April 2013 · 95.8 Percent)</div>
+        </div>
+      </div>
+
+      <div class="cv-block">
+        <h4>Soft Skills, Languages &amp; License</h4>
+        <div class="cv-entry">
+          <div class="cv-entry-title">DA IBM Maximo 7.6 · FSI Go – Concept Evolution · Vendor Cafe · MS Office · Aconex · Oracle · AutoCAD</div>
+          <div class="cv-entry-sub">English (Professional) · Tamil (Native) · Hindi (Work Proficiency) · Malayalam (Beginner) · Valid Driving License – UAE &amp; India (Light Vehicle)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      /* 1. Sticky Morphing Pill Navbar & Sliding Scroll-Spy Indicator */
+      const navWrapper = document.getElementById('navWrapper');
+      const siteNav = document.getElementById('siteNav');
+      const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+      const navIndicator = document.getElementById('navIndicator');
+      const sections = navLinks
+        .map((link) => document.getElementById(link.dataset.section))
+        .filter(Boolean);
+
+      function updateNavScroll() {
+        const isScrolled = window.scrollY > 56;
+        navWrapper.classList.toggle('scrolled', isScrolled);
+        siteNav.classList.toggle('scrolled', isScrolled);
+      }
+
+      function moveIndicator(activeLink) {
+        if (!activeLink || !navIndicator) return;
+        navIndicator.style.width = activeLink.offsetWidth + 'px';
+        navIndicator.style.transform = 'translateX(' + activeLink.offsetLeft + 'px)';
+        navIndicator.style.opacity = '1';
+      }
+
+      function setActiveSection(id) {
+        let matched = null;
+        navLinks.forEach((link) => {
+          const isMatch = link.dataset.section === id;
+          link.classList.toggle('active', isMatch);
+          if (isMatch) matched = link;
+        });
+        if (matched) {
+          moveIndicator(matched);
+        } else if (navIndicator) {
+          navIndicator.style.opacity = '0';
+        }
+      }
+
+      const spyObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              setActiveSection(entry.target.id);
+            }
+          });
+        },
+        { rootMargin: '-35% 0px -50% 0px', threshold: 0.05 }
+      );
+
+      sections.forEach((sec) => spyObserver.observe(sec));
+      window.addEventListener('scroll', updateNavScroll, { passive: true });
+      window.addEventListener('resize', () => {
+        const active = document.querySelector('.nav-link.active');
+        if (active) moveIndicator(active);
+      });
+      updateNavScroll();
+
+      /* 2. Mobile Drawer Toggle */
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      if (mobileMenuBtn && mobileDrawer) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isOpen = mobileDrawer.classList.toggle('open');
+          mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+        mobileDrawer.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileDrawer.classList.remove('open');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      /* 3. Hero Interactive Cursor Spotlight Mask Reveal (Smooth RAF Lerp) */
+      const heroPortrait = document.getElementById('heroPortrait');
+      const revealLayer = document.getElementById('revealLayer');
+      const heroSpot = document.getElementById('heroSpot');
+
+      if (heroPortrait && revealLayer && heroSpot) {
+        let targetX = 0;
+        let targetY = 0;
+        let currentX = 0;
+        let currentY = 0;
+        let targetR = 0;
+        let currentR = 0;
+        let rafId = null;
+
+        function animateSpotlight() {
+          currentX += (targetX - currentX) * 0.16;
+          currentY += (targetY - currentY) * 0.16;
+          currentR += (targetR - currentR) * 0.14;
+
+          revealLayer.style.setProperty('--spot-x', currentX.toFixed(1) + 'px');
+          revealLayer.style.setProperty('--spot-y', currentY.toFixed(1) + 'px');
+          revealLayer.style.setProperty('--spot-r', currentR.toFixed(1) + 'px');
+
+          heroSpot.style.left = currentX.toFixed(1) + 'px';
+          heroSpot.style.top = currentY.toFixed(1) + 'px';
+
+          const stillMoving =
+            Math.abs(targetX - currentX) > 0.3 ||
+            Math.abs(targetY - currentY) > 0.3 ||
+            Math.abs(targetR - currentR) > 0.3;
+
+          if (stillMoving) {
+            rafId = requestAnimationFrame(animateSpotlight);
+          } else {
+            rafId = null;
+          }
+        }
+
+        function startSpotlight(clientX, clientY) {
+          const rect = heroPortrait.getBoundingClientRect();
+          targetX = clientX - rect.left;
+          targetY = clientY - rect.top;
+          targetR = 135;
+          heroPortrait.classList.add('revealing');
+          if (!rafId) rafId = requestAnimationFrame(animateSpotlight);
+        }
+
+        function stopSpotlight() {
+          targetR = 0;
+          heroPortrait.classList.remove('revealing');
+          if (!rafId) rafId = requestAnimationFrame(animateSpotlight);
+        }
+
+        heroPortrait.addEventListener('pointerenter', (e) => {
+          const rect = heroPortrait.getBoundingClientRect();
+          currentX = e.clientX - rect.left;
+          currentY = e.clientY - rect.top;
+          startSpotlight(e.clientX, e.clientY);
+        });
+
+        heroPortrait.addEventListener('pointermove', (e) => {
+          startSpotlight(e.clientX, e.clientY);
+        });
+
+        heroPortrait.addEventListener('pointerleave', stopSpotlight);
+
+        heroPortrait.addEventListener('touchstart', (e) => {
+          if (e.touches.length > 0) {
+            const t = e.touches[0];
+            const rect = heroPortrait.getBoundingClientRect();
+            currentX = t.clientX - rect.left;
+            currentY = t.clientY - rect.top;
+            startSpotlight(t.clientX, t.clientY);
+          }
+        }, { passive: true });
+
+        heroPortrait.addEventListener('touchmove', (e) => {
+          if (e.touches.length > 0) {
+            startSpotlight(e.touches[0].clientX, e.touches[0].clientY);
+          }
+        }, { passive: true });
+
+        heroPortrait.addEventListener('touchend', stopSpotlight);
+      }
+
+      /* 4. Scroll-Triggered Staggered Reveals (.reveal-el -> .in) */
+      const revealEls = Array.from(document.querySelectorAll('.reveal-el'));
+      const revealObserver = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in');
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+      );
+      revealEls.forEach((el) => revealObserver.observe(el));
+
+      /* 5. Count-Up Animation for Operational Scale Banner */
+      const countEls = Array.from(document.querySelectorAll('.count-up'));
+      const countObserver = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            const target = parseInt(el.dataset.target, 10) || 0;
+            const duration = 1200;
+            const start = performance.now();
+
+            function step(now) {
+              const progress = Math.min((now - start) / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              el.textContent = String(Math.round(eased * target));
+              if (progress < 1) requestAnimationFrame(step);
+            }
+
+            requestAnimationFrame(step);
+            obs.unobserve(el);
+          });
+        },
+        { threshold: 0.35 }
+      );
+      countEls.forEach((el) => countObserver.observe(el));
+
+      /* 6. Interactive Responsibilities Tabs */
+      const tabBtns = Array.from(document.querySelectorAll('.tab-btn'));
+      const tabPanels = Array.from(document.querySelectorAll('.tab-panel'));
+      tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.dataset.tab;
+          tabBtns.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          tabPanels.forEach((panel) => {
+            panel.classList.toggle('active', panel.id === targetId);
+          });
+        });
+      });
+
+      /* 7. Interactive Partner Tiles */
+      const partnerTiles = Array.from(document.querySelectorAll('.partner-tile'));
+      const partnerDetail = document.getElementById('partnerDetail');
+      if (partnerTiles.length && partnerDetail) {
+        partnerDetail.textContent = partnerTiles[0].dataset.detail || '';
+        partnerTiles.forEach((tile) => {
+          tile.addEventListener('click', () => {
+            partnerTiles.forEach((t) => t.classList.remove('active'));
+            tile.classList.add('active');
+            partnerDetail.textContent = tile.dataset.detail || '';
+            partnerDetail.style.borderColor = 'rgba(195, 150, 121, 0.45)';
+          });
+        });
+      }
+
+      /* 8. Copy to Clipboard & Toast Feedback */
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(
+            () => showToast('Copied: ' + text),
+            () => fallbackCopy(text)
+          );
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Copied: ' + text);
+        } catch (err) {
+          showToast(text);
+        }
+        document.body.removeChild(ta);
+      }
+
+      document.querySelectorAll('[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', () => copyText(btn.dataset.copy));
+      });
+
+      const emailBtn = document.getElementById('emailBtn');
+      if (emailBtn) {
+        emailBtn.addEventListener('click', () => {
+          copyText('rifayath.al.thameem@outlook.com');
+        });
+      }
+
+      /* 9. Full CV Modal */
+      const cvModal = document.getElementById('cvModal');
+      const openCvBtn = document.getElementById('openCvBtn');
+      const closeCvBtn = document.getElementById('closeCvBtn');
+
+      function setModalOpen(open) {
+        if (!cvModal) return;
+        cvModal.classList.toggle('open', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+
+      if (openCvBtn) openCvBtn.addEventListener('click', () => setModalOpen(true));
+      if (closeCvBtn) closeCvBtn.addEventListener('click', () => setModalOpen(false));
+      if (cvModal) {
+        cvModal.addEventListener('click', (e) => {
+          if (e.target === cvModal) setModalOpen(false);
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') setModalOpen(false);
+      });
+    })();
+  </script>
+</body>
+</html>
